@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trần Thị Thùy Ngân | Portfolio Điện ảnh &amp; Công nghệ số</title>
+  <meta name="description" content="Digital Portfolio môn Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo của Trần Thị Thùy Ngân - K70 Lý luận, Lịch sử và Phê bình Điện ảnh và Truyền hình." />
+
+  <!-- Favicon (Tải lên sau tại đường dẫn này) -->
+  <link rel="icon" type="image/png" href="portfolio_images/00_common/favicon.png" />
+
+  <!-- Google Fonts: Serif điện ảnh cổ điển + Sans-serif hiện đại -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Hiệu ứng hạt phim (Film Grain) tinh tế -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Thanh điều hướng -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">REC</span>
+        <span class="brand-name">Thùy Ngân<span class="dot">.</span></span>
+      </a>
+
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Chuyển sang giao diện sáng" aria-pressed="false">
+        <span class="theme-toggle-icon" aria-hidden="true">☀</span>
+      </button>
+
+      <nav class="nav" aria-label="Điều hướng chính">
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Mở menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#about">Giới thiệu</a></li>
+          <li><a href="#projects">Dự án (6 Bài)</a></li>
+          <li><a href="#reflection">Tổng kết</a></li>
+          <li><a href="#contact" class="nav-cta">Liên hệ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Dải cuộn phim trang trí đầu trang -->
+    <div class="film-strip" aria-hidden="true"></div>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow mono">SCENE 01 — DIGITAL PORTFOLIO / K70</p>
+          <h1 class="hero-title">
+            Trần Thị<br />
+            <em>Thùy Ngân</em>
+          </h1>
+          <p class="hero-subtitle">
+            Sinh viên khóa <strong>K70 Lý luận, Lịch sử &amp; Phê bình Điện ảnh và Truyền hình</strong>.
+            Nơi giao thoa giữa tư duy nghệ thuật thứ bảy và năng lực công nghệ số, trí tuệ nhân tạo.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Xem 6 Dự án</a>
+            <a href="#about" class="btn btn-ghost">Hồ sơ cá nhân</a>
+          </div>
+
+          <div class="hero-meta mono">
+            <span><strong>06</strong> Module hoàn thành</span>
+            <span class="divider">/</span>
+            <span><strong>Định hướng:</strong> Trợ lý Đạo diễn</span>
+            <span class="divider">/</span>
+            <span><strong>Mục tiêu:</strong> GPA Xuất sắc</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="frame-card">
+            <div class="frame-corners" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="frame-top mono">
+              <span>● REC</span>
+              <span>24 FPS</span>
+              <span>B&amp;W 35MM</span>
+            </div>
+            <div class="avatar-wrapper">
+              <!-- Ảnh đại diện (Tải lên sau tại portfolio_images/00_common/avatar.png) -->
+              <img
+                src="portfolio_images/00_common/avt.png"
+                alt="Ảnh đại diện minh họa của Trần Thị Thùy Ngân"
+                class="avatar-img"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="avatar-fallback" aria-hidden="true">
+                <span class="mono">AVATAR</span>
+                <strong>TTTN</strong>
+                <small class="mono">portfolio_images/00_common/avatar.png</small>
+              </div>
+            </div>
+            <div class="frame-bottom mono">
+              <span>TC 00:01:24:08</span>
+              <span>ISO 400</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dải cuộn phim ngăn cách -->
+    <div class="film-strip" aria-hidden="true"></div>
+
+    <!-- TRANG GIỚI THIỆU (ABOUT) -->
+    <section id="about" class="section">
+      <div class="container">
+        <details class="section-disclosure">
+          <summary class="section-disclosure-summary">
+            <span class="section-disclosure-heading">
+              <span class="eyebrow mono">SCENE 02 — PROLOGUE</span>
+              <span class="section-title" role="heading" aria-level="2">Giới thiệu bản thân</span>
+            </span>
+            <span class="section-disclosure-hint" aria-hidden="true"></span>
+          </summary>
+
+          <div class="section-content">
+          <div class="about-grid">
+          <div class="about-card">
+            <h3>Hồ sơ sinh viên</h3>
+            <p>
+              Tôi là <strong>Trần Thị Thùy Ngân</strong>, sinh viên <strong>K70 ngành Lý luận, Lịch sử và Phê bình Điện ảnh và Truyền hình</strong>.
+              Với niềm đam mê dành cho điện ảnh, âm nhạc và bóng rổ, tôi luôn tìm kiếm cách kết nối giữa cảm thụ nghệ thuật truyền thống và tư duy hệ thống của kỷ nguyên số.
+            </p>
+            <div class="tags">
+              <span class="tag">Xem phim</span>
+              <span class="tag">Nghe nhạc</span>
+              <span class="tag">Bóng rổ</span>
+              <span class="tag">Phê bình điện ảnh</span>
+            </div>
+          </div>
+
+          <div class="about-card">
+            <h3>Mục tiêu học tập</h3>
+            <p>
+              Đạt được <strong>GPA Xuất sắc</strong> sau 4 năm học tại Trường, xây dựng nền tảng kiến thức vững chắc về nghệ thuật và điện ảnh để phục vụ thiết thực cho công việc chuyên môn sau này.
+            </p>
+          </div>
+
+          <div class="about-card">
+            <h3>Định hướng nghề nghiệp</h3>
+            <p>
+              Trở thành <strong>Trợ lý Đạo diễn</strong> và tham gia sâu vào các công việc sáng tạo, tổ chức sản xuất liên quan đến lĩnh vực điện ảnh và nghệ thuật.
+            </p>
+          </div>
+
+          <div class="about-card">
+            <h3>Mục tiêu Portfolio</h3>
+            <p>
+              Không chỉ là bài tập dự án cá nhân, trang web này là nơi hệ thống hóa toàn bộ <strong>kỹ năng số và ứng dụng AI</strong> đã được rèn luyện trong môn <em>Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo</em>, tạo nền tảng lưu trữ sản phẩm chuyên nghiệp cho tương lai.
+            </p>
+          </div>
+        </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- TRANG DỰ ÁN (PROJECTS) -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <details class="section-disclosure">
+          <summary class="section-disclosure-summary">
+            <span class="section-disclosure-heading">
+              <span class="eyebrow mono">SCENE 03 — REEL &amp; ARCHIVE</span>
+              <span class="section-title" role="heading" aria-level="2">Các dự án thành phần</span>
+            </span>
+            <span class="section-disclosure-hint" aria-hidden="true"></span>
+          </summary>
+
+          <div class="section-content">
+          <div class="section-header">
+            <p class="section-desc">
+              Tổng hợp 6 bài tập thực hành xuyên suốt 6 chương học. Nhấn vào từng thẻ để đọc tóm tắt chi tiết mục tiêu, quy trình thực hiện và mở tài liệu gốc.
+            </p>
+          </div>
+        <!-- Bộ lọc danh mục -->
+        <div class="filter-bar" role="tablist" aria-label="Lọc dự án">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Tất cả (6)</button>
+          <button class="filter-btn" data-filter="foundation" role="tab" aria-selected="false">Nền tảng số</button>
+          <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">Ứng dụng AI</button>
+          <button class="filter-btn" data-filter="ethics" role="tab" aria-selected="false">Hợp tác &amp; Đạo đức</button>
+        </div>
+
+        <!-- Lưới 6 bài tập -->
+        <div class="projects-grid" id="projectsGrid">
+          <!-- BÀI 1 -->
+          <article class="project-card" data-category="foundation" data-project="1">
+            <div class="card-top mono">
+              <span>TAKE 01</span>
+              <span>MODULE 1.4</span>
+            </div>
+            <h3 class="card-title">Máy tính &amp; Các thiết bị ngoại vi</h3>
+            <p class="card-summary">
+              Thực hành quản lý tệp tin và thư mục khoa học trên File Explorer: tạo cấu trúc <code>ThucHanh_hotensinhvien</code>, sao chép, di chuyển và xóa tệp an toàn.
+            </p>
+            <div class="card-footer">
+              <button class="btn-link open-modal" data-project="1">Xem chi tiết →</button>
+              <a href="https://docs.google.com/document/d/1IRvmcw2ehv4-Q0_3l-7e7z7aVhBWjUjhSwutC1PLONA/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="doc-link mono">Docs ↗</a>
+            </div>
+          </article>
+
+          <!-- BÀI 2 -->
+          <article class="project-card" data-category="foundation" data-project="2">
+            <div class="card-top mono">
+              <span>TAKE 02</span>
+              <span>MODULE 2.4</span>
+            </div>
+            <h3 class="card-title">Khai thác dữ liệu &amp; Thông tin học thuật</h3>
+            <p class="card-summary">
+              Nghiên cứu ảnh hưởng của truyền thông và mạng xã hội đến điện ảnh Việt Nam (bối cảnh 2025), tuyển chọn và lập bảng đánh giá độ tin cậy của 10 nguồn tài liệu.
+            </p>
+            <div class="card-footer">
+              <button class="btn-link open-modal" data-project="2">Xem chi tiết →</button>
+              <a href="https://docs.google.com/document/d/1Qh9UW-U-8WagKdOPRLSqxbWwEnZ45s2QhBPE_2afNB8/edit?tab=t.0" target="_blank" rel="noopener noreferrer" class="doc-link mono">Docs ↗</a>
+            </div>
+          </article>
+
+          <!-- BÀI 3 -->
+          <article class="project-card" data-category="ai" data-project="3">
+            <div class="card-top mono">
+              <span>TAKE 03</span>
+              <span>MODULE 3.4</span>
+            </div>
+            <h3 class="card-title">Tổng quan AI &amp; Kỹ thuật viết Prompt</h3>
+            <p class="card-summary">
+              So sánh 3 cấp độ Prompt (cơ bản, cải tiến, nâng cao) trên ChatGPT qua 3 tác vụ học tập và đúc kết công thức Master Prompt tối ưu độ chính xác.
+            </p>
+            <div class="card-footer">
+              <button class="btn-link open-modal" data-project="3">Xem chi tiết →</button>
+              <a href="https://docs.google.com/document/d/14NiibFySXPhkznLqBjMKt3szIBcZxyqUBPG1YPP1-Uw/edit?tab=t.0#heading=h.xl93j7d0nq4n" target="_blank" rel="noopener noreferrer" class="doc-link mono">Docs ↗</a>
+            </div>
+          </article>
+
+          <!-- BÀI 4 -->
+          <article class="project-card" data-category="ethics" data-project="4">
+            <div class="card-top mono">
+              <span>TAKE 04</span>
+              <span>MODULE 4.4</span>
+            </div>
+            <h3 class="card-title">Giao tiếp &amp; Hợp tác trong môi trường số</h3>
+            <p class="card-summary">
+              Phối hợp nhóm trực tuyến xây dựng kế hoạch học tập cho sinh viên năm nhất bằng bộ ba công cụ: Messenger, Google Docs và Google Drive.
+            </p>
+            <div class="card-footer">
+              <button class="btn-link open-modal" data-project="4">Xem chi tiết →</button>
+              <a href="https://docs.google.com/document/d/1oNYsnXnrhPnzcsfUSApxEYvs3levIFnR2SGo1HlXqeY/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="doc-link mono">Docs ↗</a>
+            </div>
+          </article>
+
+          <!-- BÀI 5 -->
+          <article class="project-card" data-category="ai" data-project="5">
+            <div class="card-top mono">
+              <span>TAKE 05</span>
+              <span>MODULE 5.4</span>
+            </div>
+            <h3 class="card-title">Sáng tạo nội dung số với AI tạo sinh</h3>
+            <p class="card-summary">
+              Thiết kế Infographic <em>“Sống xanh tại đô thị – 5 thói quen cho sinh viên bận rộn”</em> kết hợp Google Gemini, Midjourney và Canva AI kèm tinh chỉnh thủ công.
+            </p>
+            <div class="card-footer">
+              <button class="btn-link open-modal" data-project="5">Xem chi tiết →</button>
+              <a href="https://docs.google.com/document/d/1_OqE82C2iXmtcAs5r0WfBQRDC6hhehKc_Lpdzc2sbz0/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="doc-link mono">Docs ↗</a>
+            </div>
+          </article>
+
+          <!-- BÀI 6 -->
+          <article class="project-card" data-category="ethics" data-project="6">
+            <div class="card-top mono">
+              <span>TAKE 06</span>
+              <span>MODULE 6.4</span>
+            </div>
+            <h3 class="card-title">An toàn &amp; Liêm chính học thuật</h3>
+            <p class="card-summary">
+              So sánh chính sách AI giữa USSH, NEU, UEH; phân tích tác động AI tạo sinh với điện ảnh và xây dựng bộ 7 nguyên tắc sử dụng AI có trách nhiệm.
+            </p>
+            <div class="card-footer">
+              <button class="btn-link open-modal" data-project="6">Xem chi tiết →</button>
+              <a href="https://docs.google.com/document/d/1U0npE-s4l1gXtb4jP-DQ_mkmvRjNIXAJ4Ou6eWh7pzs/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="doc-link mono">Docs ↗</a>
+            </div>
+          </article>
+        </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- TRANG TỔNG KẾT (REFLECTION) -->
+    <section id="reflection" class="section">
+      <div class="container">
+        <details class="section-disclosure">
+          <summary class="section-disclosure-summary">
+            <span class="section-disclosure-heading">
+              <span class="eyebrow mono">SCENE 04 — END CREDITS &amp; REFLECTION</span>
+              <span class="section-title" role="heading" aria-level="2">Tổng kết hành trình</span>
+            </span>
+            <span class="section-disclosure-hint" aria-hidden="true"></span>
+          </summary>
+
+          <div class="section-content">
+        <div class="reflection-grid">
+          <div class="reflection-card">
+            <span class="ref-num mono">01</span>
+            <h3>Tìm kiếm &amp; Đánh giá nguồn tin học thuật</h3>
+            <p>
+              Giúp tôi không còn bị động trước lượng thông tin khổng lồ trên mạng, biết phân biệt giữa bài báo khoa học, dữ liệu thực tiễn và tin đồn thiếu căn cứ để thực hiện tiểu luận và phê bình điện ảnh chính xác hơn.
+            </p>
+          </div>
+
+          <div class="reflection-card">
+            <span class="ref-num mono">02</span>
+            <h3>Kỹ thuật viết Prompt hiệu quả</h3>
+            <p>
+              Thay vì đặt câu hỏi chung chung, tôi đã biết cách gán vai trò, thiết lập ngữ cảnh và đặt giới hạn thông tin để biến AI thành trợ lý đắc lực cho việc lên ý tưởng, tóm tắt tài liệu và ôn tập.
+            </p>
+          </div>
+
+          <div class="reflection-card">
+            <span class="ref-num mono">03</span>
+            <h3>An toàn số &amp; Liêm chính học thuật</h3>
+            <p>
+              Kiến thức về quyền sở hữu trí tuệ, bản quyền và trích dẫn nguồn đặc biệt quan trọng đối với sinh viên khối ngành nghệ thuật khi sáng tạo, sử dụng hình ảnh và nội dung số trong kỷ nguyên AI.
+            </p>
+          </div>
+        </div>
+
+        <div class="quote-box">
+          <blockquote>
+            “AI là chất xúc tác tuyệt vời giúp tiết kiệm thời gian kỹ thuật và mở rộng ý tưởng, nhưng người học luôn là người chủ động suy nghĩ, kiểm chứng thông tin và chịu trách nhiệm cuối cùng với sản phẩm của mình.”
+          </blockquote>
+          <p class="mono">— Trần Thị Thùy Ngân · K70 Lý luận, Lịch sử &amp; Phê bình Điện ảnh và Truyền hình</p>
+        </div>
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER / LIÊN HỆ -->
+  <footer id="contact" class="site-footer">
+    <div class="film-strip" aria-hidden="true"></div>
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">Trần Thị Thùy Ngân<span class="dot">.</span></p>
+        <p class="footer-sub">Digital Portfolio — Nhập môn Công nghệ số &amp; Ứng dụng Trí tuệ nhân tạo</p>
+      </div>
+      <div class="footer-links mono">
+        <a href="#top">Lên đầu trang ↑</a>
+      </div>
+    </div>
+    <div class="container footer-bottom mono">
+      <span>© 2026 Trần Thị Thùy Ngân</span>
+      <span>SẢN XUẤT BỞI CHỦ NHÂN PORTFOLIO</span>
+    </div>
+  </footer>
+
+  <!-- MODAL XEM CHI TIẾT DỰ ÁN -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <span class="mono" id="modalTake">TAKE 01</span>
+        <button class="modal-close" id="modalClose" aria-label="Đóng cửa sổ">✕</button>
+      </div>
+      <h3 id="modalTitle" class="modal-title">Tiêu đề dự án</h3>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-footer">
+        <a id="modalDocLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Mở tài liệu Google Docs ↗</a>
+        <button class="btn btn-ghost" id="modalCloseBtn">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
