@@ -136,23 +136,25 @@ document.addEventListener("keydown", (e) => {
 });
 // Chuyển đổi chế độ Sáng / Tối (có lưu vào localStorage)
 const themeToggle = document.getElementById("themeToggle");
+const themeToggleIcon = themeToggle?.querySelector(".theme-toggle-icon");
 
 function applyTheme(theme) {
   const isLight = theme === "light";
-  document.body.classList.toggle("light-mode", isLight);
+  document.documentElement.dataset.theme = isLight ? "light" : "dark";
   if (themeToggle) {
-    themeToggle.textContent = isLight ? "☾ Tối" : "☀ Sáng";
+    themeToggle.setAttribute("aria-label", `Chuyển sang giao diện ${isLight ? "tối" : "sáng"}`);
     themeToggle.setAttribute("aria-pressed", String(isLight));
   }
+  if (themeToggleIcon) themeToggleIcon.textContent = isLight ? "☾" : "☀";
 }
 
 // Áp dụng theme đã lưu (mặc định là dark)
-const savedTheme = localStorage.getItem("portfolio_theme") || "dark";
+const savedTheme = localStorage.getItem("portfolio_theme") === "light" ? "light" : "dark";
 applyTheme(savedTheme);
 
 if (themeToggle) {
   themeToggle.addEventListener("click", () => {
-    const nextTheme = document.body.classList.contains("light-mode") ? "dark" : "light";
+    const nextTheme = document.documentElement.dataset.theme === "light" ? "dark" : "light";
     localStorage.setItem("portfolio_theme", nextTheme);
     applyTheme(nextTheme);
   });

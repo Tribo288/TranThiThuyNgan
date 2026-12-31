@@ -20,7 +20,7 @@
   --max-width: 1120px;
 }
 
-body[data-theme="light"] {
+html[data-theme="light"] {
   color-scheme: light;
   --bg: #f6f4f0;
   --bg-alt: #ebe8e2;
