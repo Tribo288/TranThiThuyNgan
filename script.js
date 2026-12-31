@@ -134,3 +134,27 @@ modal.addEventListener("click", (e) => {
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape" && !modal.hidden) closeModal();
 });
+// Chuyển đổi chế độ Sáng / Tối (có lưu vào localStorage)
+const themeToggle = document.getElementById("themeToggle");
+
+function applyTheme(theme) {
+  const isLight = theme === "light";
+  document.body.classList.toggle("light-mode", isLight);
+  if (themeToggle) {
+    themeToggle.textContent = isLight ? "☾ Tối" : "☀ Sáng";
+    themeToggle.setAttribute("aria-pressed", String(isLight));
+  }
+}
+
+// Áp dụng theme đã lưu (mặc định là dark)
+const savedTheme = localStorage.getItem("portfolio_theme") || "dark";
+applyTheme(savedTheme);
+
+if (themeToggle) {
+  themeToggle.addEventListener("click", () => {
+    const nextTheme = document.body.classList.contains("light-mode") ? "dark" : "light";
+    localStorage.setItem("portfolio_theme", nextTheme);
+    applyTheme(nextTheme);
+  });
+}
+
